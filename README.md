@@ -1,10 +1,17 @@
 # Customer Feedback Intelligence System using LLMs
 
 **Course:** NLP Applications (S1-26_AIMLCZG519) — Assignment 1 PS-1
-**Student:** Anirban Gupta
-**BITS ID:** 2025AA05172
 **Platform:** BITS Prayogshala Remote Desktop
 **LLM backend:** Hosted Claude API (`claude-opus-4-7`)
+
+### Group Members
+
+| Name | BITS ID | Email |
+|---|---|---|
+| Anirban Gupta | 2025AA05172 | 2025AA05172@wilp.bits-pilani.ac.in |
+| Mocktic Joshi | 2025AA05758 | 2025AA05758@wilp.bits-pilani.ac.in |
+| Jay Hiteshkumar Prajapati | 2025AA05018 | 2025AA05018@wilp.bits-pilani.ac.in |
+| Anjum Rizvi | 2024AD05491 | 2024AD05491@wilp.bits-pilani.ac.in |
 
 ## Files
 
